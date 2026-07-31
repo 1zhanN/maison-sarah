@@ -33,11 +33,146 @@
     <main>
       <div class="container">
         <h1>Pre-Orders</h1>
-        <p class="tagline">
-          Our online pre-order form is currently under construction and will be
-          coming soon! In the meantime, please visit us in-store to place your
-          bakery orders.
-        </p>
+        <form action="" method="get">
+          <!-- Fieldset 1: Who is picking up -->
+          <fieldset>
+            <legend>Who is picking up</legend>
+
+            <div class="field">
+              <label " for="customer-name">Name</label>
+              <input
+                type="text"
+                id="customer-name"
+                name="customer-name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="customer-email">Email</label>
+              <input
+                type="email"
+                id="customer-email"
+                name="customer-email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+          </fieldset>
+          <!-- Fieldset 2: Pickup Day -->
+          <fieldset>
+            <legend>Pickup day</legend>
+
+            <div class="choice">
+              <p>Select Day:</p>
+              <input
+                type="radio"
+                id="day-saturday"
+                name="pickup-day"
+                value="saturday"
+                checked
+              />
+              <label for="day-saturday">Saturday</label>
+
+              <input
+                type="radio"
+                id="day-sunday"
+                name="pickup-day"
+                value="sunday"
+              />
+              <label for="day-sunday">Sunday</label>
+            </div>
+
+            <div class="choice">
+              <label for="pickup-time">Pickup time</label>
+              <select id="pickup-time" name="pickup-time">
+                <option value="9am">9:00 AM</option>
+                <option value="10am">10:00 AM</option>
+                <option value="11am">11:00 AM</option>
+                <option value="12pm">12:00 PM</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <!-- Fieldset 3: Your Order -->
+          <fieldset>
+            <legend>Your order</legend>
+
+            <div class="choice">
+              <input
+                type="checkbox"
+                id="item-sourdough"
+                name="product-sourdough"
+                value="sourdough"
+              />
+              <label for="item-sourdough">Classic Sourdough - $6.50</label>
+            </div>
+
+            <div class="choice">
+              <input
+                type="checkbox"
+                id="item-multigrain"
+                name="product-multigrain"
+                value="multigrain"
+              />
+              <label for="item-multigrain"
+                >Multigrain Country Loaf - $7.00</label
+              >
+            </div>
+
+            <div class="choice">
+              <input
+                type="checkbox"
+                id="item-croissant"
+                name="product-croissant"
+                value="croissant"
+              />
+              <label for="item-croissant">Butter Croissant - $3.75</label>
+            </div>
+
+            <div class="choice">
+              <input
+                type="checkbox"
+                id="item-pain"
+                name="product-pain"
+                value="pain-au-chocolat"
+              />
+              <label for="item-pain">Pain au Chocolat - $4.50</label>
+            </div>
+
+            <div class="choice">
+              <input
+                type="checkbox"
+                id="item-latte"
+                name="product-latte"
+                value="cafe-au-lait"
+              />
+              <label for="item-latte">Café au Lait - $4.50</label>
+            </div>
+
+            <div class="choice">
+              <input
+                type="checkbox"
+                id="item-matcha"
+                name="product-matcha"
+                value="matcha-latte"
+              />
+              <label for="item-matcha">Matcha Latte - $5.25</label>
+            </div>
+            <div class="field">
+              <label for="order-notes">Notes</label>
+              <textarea
+                id="order-notes"
+                name="order-notes"
+                placeholder="Any special requests or dietary notes?"
+              ></textarea>
+            </div>
+            <div>
+              <button type="submit">Place Pre-Order</button>
+            </div>
+          </fieldset>
+        </form>
       </div>
     </main>
 

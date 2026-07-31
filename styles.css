@@ -86,6 +86,28 @@ section {
   padding: 4rem 2rem; /* Vertical space, plus side padding so text doesn't touch the screen edge */
 }
 
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #a33900; /* Gives a clear, visible outline */
+  outline-offset: 2px;
+  border-color: #a33900;
+  box-shadow: 0 0 0 4px rgba(163, 57, 0, 0.15);
+}
+input:required {
+  border-left: 4px solid #a33900;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #a33900;
+}
 /* Brand Class Styling */
 .brand {
   font-family: "Playfair Display", serif;
@@ -132,4 +154,18 @@ section {
 
 .card img {
   width: 100%;
+}
+.field {
+  font-family: "Lato", sans-serif;
+  font-size: 1.6rem;
+  padding: 0.8rem;
+  width: 100%;
+  max-width: 40rem;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
 }
