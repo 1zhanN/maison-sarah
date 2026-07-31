@@ -68,6 +68,24 @@ main img {
 main {
   padding: 4rem 0;
 }
+
+table {
+  width: 100%;
+  padding: 1.6rem;
+  border-collapse: collapse;
+}
+th {
+  background-color: #a33900;
+  color: #f5cfb3;
+}
+tbody tr:nth-child(even) {
+  background-color: #f5cfb3; /* Use a light, subtle background color */
+}
+section {
+  width: 100%;
+  padding: 4rem 2rem; /* Vertical space, plus side padding so text doesn't touch the screen edge */
+}
+
 /* Brand Class Styling */
 .brand {
   font-family: "Playfair Display", serif;
