@@ -1,0 +1,43 @@
+/* Base Look */
+body {
+  background-color: #38312e;
+  color: #bc962f;
+}
+
+/* Dark Scheme for Header and Footer (Grouped Selector) */
+header,
+footer {
+  background-color: #38312e;
+  color: #bc962f;
+}
+
+/* Grouped Color for h1 and h2 */
+h1,
+h2 {
+  color: #ed7c40;
+}
+
+/* Nav Links Styled Through Descendant Selector */
+nav a {
+  text-decoration: none;
+  color: #bc962f;
+}
+
+/* Brand Class Styling */
+.brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #ed7c40;
+}
+
+/* Tagline Class Styling */
+.tagline {
+  font-style: italic;
+  color: #ed7c40;
+}
+
+/* Price Class Styling */
+.price {
+  color: #e58943;
+  font-weight: bold;
+}
