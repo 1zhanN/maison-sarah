@@ -1,43 +1,74 @@
-/* Base Look */
+/* Base Typography and Scale */
+html {
+  font-size: 62.5%;
+}
+
 body {
-  background-color: #38312e;
-  color: #bc962f;
+  font-family: "Lato", sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  background-color: #fdfbf7;
+  color: #2c2c2c;
+  margin: 0;
+  padding: 0;
+}
+
+/* Ensure body paragraphs stay left-aligned */
+p {
+  text-align: left;
 }
 
 /* Dark Scheme for Header and Footer (Grouped Selector) */
 header,
 footer {
-  background-color: #38312e;
-  color: #bc962f;
+  background-color: #3b2f2f;
+  color: #f4eee1;
+  text-align: center;
 }
 
-/* Grouped Color for h1 and h2 */
+/* Heading Scale with Playfair Display */
 h1,
 h2 {
-  color: #ed7c40;
+  font-family: "Playfair Display", serif;
+  color: #5c3a21;
+}
+
+h1 {
+  font-size: 3.6rem;
+  letter-spacing: 0.05rem;
+}
+
+h2 {
+  font-size: 2.4rem;
 }
 
 /* Nav Links Styled Through Descendant Selector */
 nav a {
   text-decoration: none;
-  color: #bc962f;
+  color: #f4eee1;
 }
 
 /* Brand Class Styling */
 .brand {
-  font-weight: bold;
-  font-size: 1.2rem;
-  color: #ed7c40;
+  font-family: "Playfair Display", serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #ffecd1;
 }
 
 /* Tagline Class Styling */
 .tagline {
   font-style: italic;
-  color: #ed7c40;
+  color: #6b4f4f;
 }
 
 /* Price Class Styling */
 .price {
-  color: #e58943;
+  color: #b85d19;
   font-weight: bold;
+}
+
+/* Smaller footer line at 1.4rem */
+footer {
+  font-size: 1.4rem;
 }
